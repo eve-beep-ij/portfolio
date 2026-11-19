@@ -1,27 +1,15 @@
-import shopnow from "../assets/shopnow.png";
+import stEves from "../assets/st-eves.png";
 
 const projects = [
-  
-   {
-  title: "Shopnow",
-  description:
-    "A responsive online store where customers browse products, choose their preferred items and quantities, and add them to a cart. The cart updates totals instantly, so shoppers always see exactly what they're buying.",
-  tech: "React, CSS, Django, Bootstrap",
-  image: shopnow,
-  live: "https://portfolio-pied-xi-swiq72zuu0.vercel.app",
-  code: "https://github.com/eve-beep-ij/portfolio",
-},
-    
-  // {
-  //   title: "Project two",
-  //   description: "A short description of what this project does.",
-  //   tech: "JavaScript, API",
-  // },
-  // {
-  //   title: "Project three",
-  //   description: "A short description of what this project does.",
-  //   tech: "React, Vite",
-  // },
+  {
+    title: "St Eves Appointment Booking",
+    description:
+      "A medical appointment booking system. Patients find a doctor and book a free time slot, doctors manage their schedules and write visit notes, and each role only sees what it is allowed to see.",
+    image: stEves,
+    demo: "https://youtu.be/DvlkFNO9T8U",
+    code: "https://github.com/eve-beep-ij/st-eves-frontend",
+    backend: "https://github.com/eve-beep-ij/st-eves-api",
+  },
 ];
 
 export default function Project() {
@@ -31,12 +19,25 @@ export default function Project() {
       <div className="project-grid">
         {projects.map((p) => (
           <article key={p.title} className="project-card">
-          {p.image && (
-  <img src={p.image} alt={`${p.title} screenshot`} className="project-image" />)}
+            {p.image && (
+              <img src={p.image} alt={`${p.title} screenshot`} className="project-image" />
+            )}
             <h2>{p.title}</h2>
             <p>{p.description}</p>
-            <small>{p.tech}</small>
-            <div className="project-links"></div>
+            <div className="project-links">
+              {p.demo && (
+                <a href={p.demo} target="_blank" rel="noreferrer">Watch demo</a>
+              )}
+              {p.live && (
+                <a href={p.live} target="_blank" rel="noreferrer">Live site</a>
+              )}
+              {p.code && (
+                <a href={p.code} target="_blank" rel="noreferrer">Code</a>
+              )}
+              {p.backend && (
+                <a href={p.backend} target="_blank" rel="noreferrer">Backend code</a>
+              )}
+            </div>
           </article>
         ))}
       </div>
