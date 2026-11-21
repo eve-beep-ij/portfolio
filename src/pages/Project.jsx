@@ -7,6 +7,7 @@ const projects = [
       "A medical appointment booking system. Patients find a doctor and book a free time slot, doctors manage their schedules and write visit notes, and each role only sees what it is allowed to see.",
     image: stEves,
     demo: "https://youtu.be/DvlkFNO9T8U",
+    live: "https://st-eves-frontend.vercel.app",
     code: "https://github.com/eve-beep-ij/st-eves-frontend",
     backend: "https://github.com/eve-beep-ij/st-eves-api",
   },
