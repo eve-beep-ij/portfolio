@@ -15,7 +15,7 @@ const projects = [
   {
     title: "Eves Shop E-commerce",
     description:
-      "The front end of Eves Shop, a dropshipping store. Customers browse products, fill a cart, create an account and place orders, then follow each order's status and tracking number.",
+      "A dropshipping store. Customers browse products, fill a cart, create an account and place orders, then follow each order's status and tracking number.",
     image: evesShop,
     demo: "https://youtu.be/yv7Vy5IkbGY",
     live: "https://eves-shop-frontend.vercel.app",
