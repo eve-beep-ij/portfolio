@@ -12,16 +12,16 @@ const projects = [
     code: "https://github.com/eve-beep-ij/st-eves-frontend",
     backend: "https://github.com/eve-beep-ij/st-eves-api",
   },
-  // {
-  //   title: "Eves Shop E-commerce",
-  //   description:
-  //     "A dropshipping store. Customers browse products, fill a cart, create an account and place orders, then follow each order's status and tracking number.",
-  //   image: evesShop,
-  //   demo: "https://youtu.be/yv7Vy5IkbGY",
-  //   live: "https://eves-shop-frontend.vercel.app",
-  //   code: "https://github.com/eve-beep-ij/eves-shop-frontend",
-  //   backend: "https://github.com/eve-beep-ij/eves-shop-api",
-  // },
+  {
+    title: "Eves Shop E-commerce",
+    description:
+      "A dropshipping store. Customers browse products, fill a cart, create an account and place orders, then follow each order's status and tracking number.",
+    image: evesShop,
+    demo: "https://youtu.be/inEDvWPTKTY",
+    live: "https://eves-shop-frontend.vercel.app",
+    code: "https://github.com/eve-beep-ij/eves-shop-frontend",
+    backend: "https://github.com/eve-beep-ij/eves-shop-api",
+  },
 ];
 
 export default function Project() {
